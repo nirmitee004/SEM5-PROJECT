@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ready-Made Frames - Frame-site</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        header {
+            background-color: #0f172a;
+            color: #e5e7eb;
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+        }
+
+        header nav {
+            margin: 8px 0;
+        }
+
+        header nav a {
+            color: #60a5fa;
+            text-decoration: none;
+            margin: 0 12px;
+            font-weight: bold;
+            font-size: 0.95rem;
+            transition: color 0.3s;
+        }
+
+        header nav a:hover {
+            color: #34d399;
+        }
+
+        header p {
+            font-style: italic;
+            margin-top: 5px;
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        /* Products Section */
+        .products {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .products h2 {
+            font-size: 2rem;
+            color: #0f172a;
+            margin-bottom: 30px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .product-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-card .details {
+            padding: 15px;
+            flex-grow: 1;
+        }
+
+        .product-card .details h3 {
+            font-size: 1.2rem;
+            color: #0f172a;
+            margin-bottom: 10px;
+        }
+
+        .product-card .details p {
+            font-size: 1rem;
+            color: #4b5563;
+            margin-bottom: 15px;
+        }
+
+        .product-card button {
+            padding: 12px;
+            margin: 10px 15px 15px 15px;
+            background-color: #60a5fa;
+            color: #fff;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .product-card button:hover {
+            background-color: #34d399;
+            transform: translateY(-2px);
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0f172a;
+            color: #e5e7eb;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            header nav a {
+                font-size: 0.85rem;
+                margin: 0 8px;
+            }
+
+            header p {
+                font-size: 0.8rem;
+            }
+
+            .product-card img {
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Frame-site</h1>
+        <nav>
+            <a href="frame.htnl.html">Home</a>
+            <a href="products frame.html">Products</a>
+            <a href="customize.html">Customize</a>
+        </nav>
+        <p>"Frame Your Memories, Showcase Your Style."</p>
+    </header>
+
+    <section class="products">
+        <h2>Ready-Made Frames</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/classic-frame.jpg" alt="Classic Frame">
+                <div class="details">
+                    <h3>Classic Frame</h3>
+                    <p>Elegant wooden frame perfect for family photos.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/modern-frame.jpg" alt="Modern Frame">
+                <div class="details">
+                    <h3>Modern Frame</h3>
+                    <p>Sleek minimalist frame for contemporary art.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/rustic-frame.jpg" alt="Rustic Frame">
+                <div class="details">
+                    <h3>Rustic Frame</h3>
+                    <p>Warm, natural wood frame with farmhouse style.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/vintage-frame.jpg" alt="Vintage Frame">
+                <div class="details">
+                    <h3>Vintage Frame</h3>
+                    <p>Antique-style frame with retro charm.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/modern-frame.jpg" alt="Modern Frame">
+                <div class="details">
+                    <h3>Modern Frame</h3>
+                    <p>Sleek minimalist frame for contemporary art.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/modern-frame.jpg" alt="Modern Frame">
+                <div class="details">
+                    <h3>Modern Frame</h3>
+                    <p>Sleek minimalist frame for contemporary art.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/modern-frame.jpg" alt="Modern Frame">
+                <div class="details">
+                    <h3>Modern Frame</h3>
+                    <p>Sleek minimalist frame for contemporary art.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/modern-frame.jpg" alt="Modern Frame">
+                <div class="details">
+                    <h3>Modern Frame</h3>
+                    <p>Sleek minimalist frame for contemporary art.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/modern-frame.jpg" alt="Modern Frame">
+                <div class="details">
+                    <h3>Modern Frame</h3>
+                    <p>Sleek minimalist frame for contemporary art.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/modern-frame.jpg" alt="Modern Frame">
+                <div class="details">
+                    <h3>Modern Frame</h3>
+                    <p>Sleek minimalist frame for contemporary art.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/modern-frame.jpg" alt="Modern Frame">
+                <div class="details">
+                    <h3>Modern Frame</h3>
+                    <p>Sleek minimalist frame for contemporary art.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/modern-frame.jpg" alt="Modern Frame">
+                <div class="details">
+                    <h3>Modern Frame</h3>
+                    <p>Sleek minimalist frame for contemporary art.</p>
+                </div>
+                <button>Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Frame-site. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

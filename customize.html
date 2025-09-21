@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customize Your Frame</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header – Updated Sizes */
+header {
+    background-color: #0f172a;
+    color: #e5e7eb;
+    padding: 15px 0; /* reduced padding */
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    font-size: 1.8rem; /* smaller font */
+    margin-bottom: 5px; /* less spacing */
+}
+
+header nav {
+    margin: 8px 0;
+}
+
+header nav a {
+    color: #60a5fa;
+    text-decoration: none;
+    margin: 0 12px; /* slightly reduced spacing */
+    font-weight: bold;
+    font-size: 0.95rem; /* smaller font */
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #34d399;
+}
+
+header p {
+    font-style: italic;
+    margin-top: 5px; /* reduced margin */
+    color: #94a3b8;
+    font-size: 0.9rem; /* smaller font */
+}
+
+/* Responsive header adjustments */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    header nav a {
+        font-size: 0.85rem;
+        margin: 0 8px;
+    }
+
+    header p {
+        font-size: 0.8rem;
+    }
+}
+
+
+        /* Customize Section */
+        .customize {
+            max-width: 900px;
+            margin: 50px auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .customize h2 {
+            text-align: center;
+            font-size: 2rem;
+            color: #0f172a;
+            margin-bottom: 30px;
+        }
+
+        .customize form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .customize label {
+            font-weight: bold;
+            color: #0f172a;
+            margin-bottom: 5px;
+        }
+
+        .customize input[type="text"],
+        .customize input[type="email"],
+        .customize input[type="tel"],
+        .customize select,
+        .customize textarea,
+        .customize input[type="file"] {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+
+        .customize input[type="text"]:focus,
+        .customize input[type="email"]:focus,
+        .customize input[type="tel"]:focus,
+        .customize select:focus,
+        .customize textarea:focus,
+        .customize input[type="file"]:focus {
+            border-color: #60a5fa;
+        }
+
+        .customize textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .customize button {
+            padding: 12px;
+            background-color: #60a5fa;
+            color: #ffffff;
+            font-weight: bold;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        .customize button:hover {
+            background-color: #34d399;
+            transform: translateY(-2px);
+        }
+
+        #responseMessage {
+            font-size: 1rem;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0f172a;
+            color: #e5e7eb;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .customize {
+                padding: 30px 20px;
+            }
+
+            .customize h2 {
+                font-size: 1.8rem;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header nav a {
+                margin: 0 10px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Frame-site</h1>
+        <nav>
+            <a href="frame.htnl.html">Home</a>
+            <a href="products frame.html">Products</a>
+            <a href="customize.html">Customize</a>
+        </nav>
+        <p>"Frame Your Memories, Showcase Your Style."</p>
+    </header>
+
+    <section class="customize">
+        <h2>Customize Your Frame</h2>
+        <form id="frameForm" enctype="multipart/form-data">
+            <!-- Customer Info -->
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <!-- Frame Options -->
+            <label for="frameType">Select Frame Type:</label>
+            <select id="frameType" name="frameType" required>
+                <option value="">--Select Frame--</option>
+                <option value="Classic">Classic / Traditional</option>
+                <option value="Modern">Modern / Minimalist</option>
+                <option value="Rustic">Rustic / Farmhouse</option>
+                <option value="Vintage">Vintage / Antique</option>
+                <option value="Floating">Floating Frame</option>
+                <option value="ShadowBox">Shadow Box</option>
+            </select>
+
+            <label for="frameSize">Select Frame Size:</label>
+            <select id="frameSize" name="frameSize" required>
+                <option value="">--Select Size--</option>
+                <option value="Small">Small (4x6)</option>
+                <option value="Medium">Medium (8x10)</option>
+                <option value="Large">Large (12x16)</option>
+                <option value="Custom">Custom Size</option>
+            </select>
+
+            <!-- Upload Photo -->
+            <label for="photo">Upload Your Photo / Artwork:</label>
+            <input type="file" id="photo" name="photo" accept="image/*" required>
+
+            <label for="message">Special Instructions (Optional):</label>
+            <textarea id="message" name="message" placeholder="Any special requests?"></textarea>
+
+            <button type="submit">Submit Custom Frame</button>
+        </form>
+
+        <p id="responseMessage" style="color: green; margin-top: 15px;"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Frame-site. All Rights Reserved.</p>
+    </footer>
+
+    <script src="customize.js"></script>
+</body>
+</html>
